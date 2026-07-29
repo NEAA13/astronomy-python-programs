@@ -1,0 +1,28 @@
+#1. The Age Calculation Machine
+def calculate_space_age(earth_years, orbital_period_days):
+    # Convert your current age in years into total days
+    age_in_days = earth_years * 365.25
+    # Calculate your age on the target planet
+    space_age = age_in_days / orbital_period_days
+    return round(space_age, 2)
+#2. Get User Input
+print("--- SPACE AGE CALCULATOR --")
+user_age = float(input("Enter your age on Earth (e.g., 12 or 13): "))
+# 3. Choose Destination
+print("\nDestinations: Mercury, Mars, Jupiter")
+choice = input("Select a planet to veiw your age: ").lower()
+#4. Destination Making and Math
+if choice == "mercury":
+    mercury_period = 88.0
+    result = calculate_space_age_, mercury_period
+    print("On Mercury, you would  be:", result, "years old!")
+elif choice == "mars":
+    mars_period = 687.0
+    result = calculate_space_age(user_age, mars_period)
+    print("On Mars, you would be:", result, "years old")
+elif choice == "jupiter":
+    jupiter_period = 4333.0
+    result = calculate_space_age(user_age, jupiter_period)
+    print("On Jupiter, you would be:", result, "years old!")
+else:
+    print("Planet not recognised! Check your spelling.")
